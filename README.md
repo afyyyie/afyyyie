@@ -10,6 +10,12 @@ Learning, experimenting, and building software one step at a time. ♡
 
 <br>
 
+<a href="https://www.linkedin.com/in/afeeda-abdul-azeez">
+  <img src="https://img.shields.io/badge/LinkedIn-F78DB7?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+</a>
+
+<br>
+
 <img src="./pink_blocks.gif" width="100%" alt="Moving pink blocks">
 
 <br>
