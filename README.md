@@ -10,7 +10,7 @@ Learning, experimenting, and building software one step at a time. ♡
 
 <br>
 
-<a href="https://www.linkedin.com/in/afeeda-abdul-azeez">
+<a href="https://www.linkedin.com/in/afeeda-abdul-azeez-2bb4a5358/">
   <img src="https://img.shields.io/badge/LinkedIn-F78DB7?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
 </a>
 
