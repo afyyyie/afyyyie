@@ -2,7 +2,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=F78DB7&center=true&vCenter=true&width=600&lines=Hello%2C+I'm+Afyyyie!;CSE+student+%7C+Creative+problem+solver;Learning+and+building+software" alt="Pink typing animation" />
 
-### ✿ A little corner of the internet ✿
+### ✿ A little corner of my GitHub ✿
 
 **B.Tech Computer Science student**
 
